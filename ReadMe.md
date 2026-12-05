@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://github.com/martinmol2007">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=4FC3F7&center=true&vCenter=true&width=600&lines=¡Hola!+Soy+Martín+👋;Estudiante+de+Ingeniería+Informática;C%2B%2B+lover+%E2%9A%A1;Aprendiendo+algo+nuevo+cada+día+🚀" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=4FC3F7&center=true&vCenter=true&width=600&lines=%C2%A1Hola!+Soy+Mart%C3%ADn+%F0%9F%91%8B;Estudiante+de+Ingenier%C3%ADa+Inform%C3%A1tica;C%2B%2B+lover+%E2%9A%A1;Aprendiendo+algo+nuevo+cada+d%C3%ADa+%F0%9F%9A%80" alt="Typing SVG" />
   </a>
 </p>
 
